@@ -40,8 +40,8 @@ git clone https://github.com/AlexGamerylo/Juego3D.git
 
 | Indicador | Valor |
 |---|---|
-| Commits totales | 6 |
-| Issues/PRs fusionados | 1/1 issues · 2/2 PRs |
+| Commits totales | 9 |
+| Issues/PRs fusionados | 2/2 issues · 3/3 PRs |
 | Cobertura de pruebas | 0 % |
 | Última actualización | 2026-12-16 |
 
