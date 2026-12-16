@@ -1,5 +1,6 @@
 using UnityEngine;
 
+/// <summary>Cámara que sigue al vehículo, con vista trasera o de conductor.</summary>
 public class FollowPlayer : MonoBehaviour
 {
     public GameObject player;  // el vehículo
@@ -9,13 +10,13 @@ public class FollowPlayer : MonoBehaviour
 
     void Update()
     {
-        // C cambia entre camara trasera y vista de conductor
         if (Input.GetKeyDown(KeyCode.C))
         {
             driverView = !driverView;
         }
     }
 
+    // LateUpdate corre después de mover el auto, así la cámara no tiembla
     void LateUpdate()
     {
         if (driverView)
@@ -26,11 +27,10 @@ public class FollowPlayer : MonoBehaviour
         }
         else
         {
-            // Detrás del vehículo, girando con él
+            // El offset se rota con el auto para quedar siempre detrás aunque gire
             transform.position = player.transform.position
                                + player.transform.rotation * offset;
-            // Mirar al vehículo (un poco arriba del piso)
-            transform.LookAt(player.transform.position + Vector3.up * 1.5f);
+            transform.LookAt(player.transform.position + Vector3.up * 1.5f); // un poco arriba del piso
         }
     }
 }

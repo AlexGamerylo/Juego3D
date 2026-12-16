@@ -1,6 +1,6 @@
 using UnityEngine;
 
-// Conduce solo siguiendo los puntos de la pista
+/// <summary>Conduce solo siguiendo los puntos de la pista por su carril.</summary>
 public class Rival : MonoBehaviour
 {
     public float carril = 0f;   // metros a la derecha (+) o izquierda (-) del centro

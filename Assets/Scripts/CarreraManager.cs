@@ -3,7 +3,7 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
-// Controla la salida, las vueltas, el tiempo, la posición y el final
+/// <summary>Controla la salida, las vueltas, el tiempo, la posición y el final de la carrera.</summary>
 public class CarreraManager : MonoBehaviour
 {
     public static CarreraManager Instance;
@@ -25,6 +25,7 @@ public class CarreraManager : MonoBehaviour
     public AudioClip sonidoConteo;
     public AudioClip sonidoSalida;
 
+    /// <summary>Falso durante la cuenta regresiva y al terminar; los autos no aceleran sin esto.</summary>
     public bool EnCarrera { get; private set; }
 
     private bool terminada;
@@ -92,6 +93,7 @@ public class CarreraManager : MonoBehaviour
         textoVelocidad.text = Mathf.RoundToInt(Mathf.Abs(jugador.Velocidad) * 3.6f) + " km/h";
     }
 
+    // Gana posición quien recorrió más puntos de la pista, no quien está más cerca de la meta
     int Posicion()
     {
         int posicion = 1;
@@ -125,6 +127,7 @@ public class CarreraManager : MonoBehaviour
         return minutos + ":" + (segundos - minutos * 60).ToString("00.00");
     }
 
+    /// <summary>Recarga la carrera. Lo llaman el botón del panel final y la tecla Enter.</summary>
     public void Reiniciar()
     {
         SceneManager.LoadScene(SceneManager.GetActiveScene().name);

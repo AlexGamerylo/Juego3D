@@ -1,6 +1,6 @@
 using UnityEngine;
 
-// Lee el teclado y maneja el auto del jugador
+/// <summary>Lee el teclado y maneja el auto del jugador; también el sonido del motor y de los choques.</summary>
 public class Jugador : MonoBehaviour
 {
     public AudioSource motor;

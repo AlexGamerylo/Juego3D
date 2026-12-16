@@ -1,6 +1,6 @@
 using UnityEngine;
 
-// Física del auto y avance en la pista. Lo usan el jugador y los rivales
+/// <summary>Física del auto y avance en la pista. Lo comparten el jugador y los rivales.</summary>
 public class Auto : MonoBehaviour
 {
     public Pista pista;
@@ -17,7 +17,9 @@ public class Auto : MonoBehaviour
 
     private Rigidbody rb;
 
+    /// <summary>Velocidad hacia adelante en m/s; negativa en reversa.</summary>
     public float Velocidad { get { return Vector3.Dot(rb.linearVelocity, transform.forward); } }
+    /// <summary>Vueltas terminadas según los puntos recorridos.</summary>
     public int VueltasCompletas { get { return avance < 0 ? 0 : avance / pista.Total; } }
 
     void Awake()
@@ -80,12 +82,14 @@ public class Auto : MonoBehaviour
         return mejor;
     }
 
+    /// <summary>Pone el auto quieto en el punto de la pista donde va, mirando hacia adelante.</summary>
     public void VolverALaPista()
     {
         rb.linearVelocity = Vector3.zero;
         rb.angularVelocity = Vector3.zero;
         Vector3 destino = pista.Punto(avance) + Vector3.up * 0.2f;
         Quaternion rotacion = Quaternion.LookRotation(pista.Direccion(avance));
+        // Se mueve el Rigidbody y el Transform para que la física no lo devuelva al lugar anterior
         rb.position = destino;
         rb.rotation = rotacion;
         transform.SetPositionAndRotation(destino, rotacion);
