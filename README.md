@@ -1,6 +1,10 @@
 # Conduce, sigue y esquiva
 
-**Materia**: Lenguajes de Programación | **Periodo**: 2026-2 | **Estado**: Completado
+Área/Categoría: Lenguajes de Programación | Periodo: 2026-2 | Estado: Completado
+
+## Equipo de trabajo
+
+- [Jeremy Llerena](https://github.com/AlexGamerylo)
 
 ## Capturas / Demo
 
@@ -36,14 +40,14 @@ git clone https://github.com/AlexGamerylo/Juego3D.git
 
 | Indicador | Valor |
 |---|---|
-| Commits totales | 4 |
-| Issues/PRs fusionados | 1/1 |
+| Commits totales | 6 |
+| Issues/PRs fusionados | 1/1 issues · 2/2 PRs |
 | Cobertura de pruebas | 0 % |
-| Última actualización | 2026-12-10 |
+| Última actualización | 2026-12-16 |
 
-## Reflexión y Aprendizajes
+## Retrospectiva y Aprendizajes
 
-- Habilidades desarrolladas: mover objetos en 3D con `transform`, seguir al jugador con la cámara, usar física con Rigidbody y armar una carrera con vueltas y posiciones.
-- Qué funcionó bien: usar `LateUpdate` para la cámara, así no tiembla, y que el jugador y los rivales compartan el mismo script `Auto`.
-- Qué se podría mejorar: los rivales no detectan obstáculos, solo siguen la pista; faltaría que los esquiven.
-- Conceptos clave aplicados de la materia: vectores y rotaciones, `Time.deltaTime`, corrutinas y diferencia entre `Update`, `FixedUpdate` y `LateUpdate`.
+- **Habilidades desarrolladas:** mover objetos en 3D con `transform`, seguir al jugador con la cámara, usar física con Rigidbody y armar una carrera con vueltas y posiciones.
+- **Qué funcionó bien:** usar `LateUpdate` para la cámara, así no tiembla, y que el jugador y los rivales compartan el mismo script `Auto`.
+- **Qué se podría mejorar:** los rivales no detectan obstáculos, solo siguen la pista; faltaría que los esquiven.
+- **Conceptos técnicos clave aplicados:** vectores y rotaciones, `Time.deltaTime`, corrutinas y diferencia entre `Update`, `FixedUpdate` y `LateUpdate`.
