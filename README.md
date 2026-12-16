@@ -1,4 +1,4 @@
-# Conduce, sigue y esquiva
+# Juego de carreras 3D
 
 Área/Categoría: Lenguajes de Programación | Periodo: 2026-2 | Estado: Completado
 
@@ -14,13 +14,13 @@
 
 ## Funcionalidad
 
-- [x] Vehículo controlado con W/S y A/D (`PlayerController`) [Commit](https://github.com/AlexGamerylo/Juego3D/commit/0db7bc6)
-- [x] Cámara de persecución y vista de conductor con la tecla C (`FollowPlayer`) [Commit](https://github.com/AlexGamerylo/Juego3D/commit/0db7bc6)
-- [x] Obstáculos con Rigidbody, límite de carretera y segundo tramo [Commit](https://github.com/AlexGamerylo/Juego3D/commit/0db7bc6)
-- [x] Circuito cerrado con muros, meta y 3 vueltas (`Pista`, `CarreraManager`) [Commit](https://github.com/AlexGamerylo/Juego3D/commit/184e29e)
-- [x] Tres rivales que siguen los puntos de la pista (`Rival`) [Commit](https://github.com/AlexGamerylo/Juego3D/commit/184e29e)
-- [x] Posición, tiempo, mejor vuelta, velocidad y pantalla final con reinicio [Commit](https://github.com/AlexGamerylo/Juego3D/commit/184e29e)
-- [x] Sonidos de motor, choque y cuenta regresiva [Commit](https://github.com/AlexGamerylo/Juego3D/commit/184e29e)
+- [x] Vehículo controlado con W/S y A/D (`PlayerController`) [Commit](https://github.com/AlexGamerylo/juego-carreras-3d/commit/0db7bc6)
+- [x] Cámara de persecución y vista de conductor con la tecla C (`FollowPlayer`) [Commit](https://github.com/AlexGamerylo/juego-carreras-3d/commit/0db7bc6)
+- [x] Obstáculos con Rigidbody, límite de carretera y segundo tramo [Commit](https://github.com/AlexGamerylo/juego-carreras-3d/commit/0db7bc6)
+- [x] Circuito cerrado con muros, meta y 3 vueltas (`Pista`, `CarreraManager`) [Commit](https://github.com/AlexGamerylo/juego-carreras-3d/commit/184e29e)
+- [x] Tres rivales que siguen los puntos de la pista (`Rival`) [Commit](https://github.com/AlexGamerylo/juego-carreras-3d/commit/184e29e)
+- [x] Posición, tiempo, mejor vuelta, velocidad y pantalla final con reinicio [Commit](https://github.com/AlexGamerylo/juego-carreras-3d/commit/184e29e)
+- [x] Sonidos de motor, choque y cuenta regresiva [Commit](https://github.com/AlexGamerylo/juego-carreras-3d/commit/184e29e)
 
 ## Tecnologías
 
@@ -29,7 +29,7 @@
 ## Ejecución
 
 ```bash
-git clone https://github.com/AlexGamerylo/Juego3D.git
+git clone https://github.com/AlexGamerylo/juego-carreras-3d.git
 # abrir la carpeta desde Unity Hub con Unity 6000.6.8f1
 # abrir Assets/Scenes/Carrera.unity y presionar Play
 # la práctica inicial está en Assets/Scenes/Prototype 1.unity
@@ -40,8 +40,8 @@ git clone https://github.com/AlexGamerylo/Juego3D.git
 
 | Indicador | Valor |
 |---|---|
-| Commits totales | 9 |
-| Issues/PRs fusionados | 2/2 issues · 3/3 PRs |
+| Commits totales | 12 |
+| Issues/PRs fusionados | 3/3 issues · 4/4 PRs |
 | Cobertura de pruebas | 0 % |
 | Última actualización | 2026-12-16 |
 
